@@ -1,0 +1,37 @@
+# dependencies
+/node_modules
+
+# next.js build output
+/.next/
+/out/
+/build
+
+# npm / local cache
+/.npm-cache/
+*.log
+npm-debug.log*
+
+# typescript build info
+*.tsbuildinfo
+next-env.d.ts
+
+# environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# local / os
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# misc
+.vercel
+
+# private design reference & agent rules (kept locally only)
+/Thanuja Shree’s Creative Portfolio Desk.png
+/portfolio-reference-spec.md
+/AGENTS.md
